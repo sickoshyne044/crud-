@@ -1,0 +1,45 @@
+# Dokumentacja projektu – Notatnik CRUD
+
+## 1. Opis aplikacji
+Notatnik CRUD to prosta aplikacja internetowa, która umożliwia zarządzanie notatkami. Użytkownik może dodawać, wyświetlać, edytować i usuwać notatki.
+
+## 2. Wykorzystane technologie
+- HTML – tworzenie struktury strony.
+- CSS – wygląd aplikacji.
+- PHP – obsługa aplikacji.
+- MySQL – przechowywanie danych.
+- XAMPP – lokalny serwer.
+
+## 3. Baza danych
+Nazwa bazy danych: `crud`
+
+Nazwa tabeli: `notatki`
+
+Tabela zawiera następujące pola:
+- `id` – identyfikator notatki.
+- `tytul` – tytuł notatki.
+- `tresc` – treść notatki.
+- `data_dodania` – data dodania notatki.
+
+## 4. Funkcje aplikacji
+Aplikacja posiada cztery główne funkcje CRUD:
+
+- **Create** – dodawanie nowych notatek.
+- **Read** – wyświetlanie zapisanych notatek.
+- **Update** – edytowanie istniejących notatek.
+- **Delete** – usuwanie notatek.
+
+## 5. Struktura projektu
+- `index.php` – główny plik aplikacji.
+- `style.css` – plik odpowiedzialny za wygląd strony.
+
+## 6. Uruchomienie aplikacji
+1. Zainstalować XAMPP.
+2. Uruchomić Apache i MySQL.
+3. Umieścić folder projektu w katalogu `htdocs`.
+4. Utworzyć bazę danych `crud` w phpMyAdmin.
+5. Utworzyć tabelę `notatki`.
+6. Otworzyć aplikację w przeglądarce pod adresem `http://localhost/notatnik/`.
+
+## 7. Podsumowanie
+Celem projektu było stworzenie prostej aplikacji internetowej do zarządzania notatkami. Aplikacja wykorzystuje technologie frontendowe, backendowe oraz bazę danych. Wszystkie podstawowe funkcje CRUD zostały zaimplementowane.
